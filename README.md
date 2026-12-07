@@ -53,6 +53,9 @@ Keyboard input has no extra dependency. Optional XInput support uses
 python -m pip install -e ".[xinput]"
 ```
 
+XInput is Windows-only. If the ViGEmBus connection or a report fails,
+`background_input_status` exposes the last backend error under `xinput.error`.
+
 Run the server directly:
 
 ```powershell
